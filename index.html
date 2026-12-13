@@ -1,0 +1,12 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The Shupe Archives</title>
+<link rel=stylesheet href=style.css>
+<link rel="alternate" type="application/rss+xml" href="./timeline.xml" title="The Shupe Archives">
+<header><div class="wrap bar"><a href="./" class=logo><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h30v6H3zM5 16v15h26V16M7 10V6h22v4M10 6V3h16v3M13 21h10v4H13z"/></svg>The Autonomous Archive</a><nav><button class=current onclick="go()">Timeline</button><button onclick="sources()">Sources</button><button onclick="about()">About</button></nav></div></header>
+<main class=wrap><section><div><div class=kicker>Digital collection &nbsp; / &nbsp; 2014–2023</div><h1>The Shupe Archives</h1><p>A timeline of the organized anti-trans movement through Shupe’s correspondence, published articles, and legislative records.</p></div><img src=files.svg alt=""></section>
+<div id=timeline><div class=tools><div id=tabs></div><button id=searchButton aria-label="Search archive" onclick="toggleSearch()"><svg width=22 height=22 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx=10 cy=10 r=7.5 /><path d="M16 16l6 6"/></svg></button></div>
+<div id=box hidden><input type=search placeholder="Search names, bills, and quotations" aria-label="Search records"><button onclick="toggleSearch()">Close</button></div>
+<div class=meta><span id=count aria-live=polite></span><button id=sort onclick="reverse=!reverse;render()">Oldest first</button></div>
+<div id=list></div></div></main>
+<footer class=wrap>Research by Ali Hart · <a href="https://alihartwrites.substack.com">The Autonomous Archive</a><div class="feed"><a href="./timeline.xml" target="_blank" rel="noopener">Timeline RSS</a><span id="rssStatus">Checking feed…</span></div></footer>
+<dialog><form method=dialog><button aria-label=Close>×</button></form><article></article></dialog>
+<script src=data.js></script><script src=app.js></script><script src=live.js></script></html>
